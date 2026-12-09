@@ -41,7 +41,7 @@ jobs:
           PROJECT_NUMBER: "170"
           PROJECT_TITLE: CheetahRangers
           ISSUE_TYPE: Task
-          PROJECT_FIELDS: '{"Status":"Ready","Priority":"Must","Area":"Upgrade"}'
+          PROJECT_FIELDS: '{"Status":"Ready","Priority":"Must","Tag":"Release"}'
         run: |
           set -euo pipefail
           title="Create new release of ${PROJECT:-$(basename "$GH_REPO")}"
